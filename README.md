@@ -1,4 +1,4 @@
-# 🔍 INDEXADOR DE ALTA PERFOMRMACE - TABELA HASH EM C
+# 🔍 INDEXADOR DE ALTA PERFORMANCE - TABELA HASH EM C
 
 Projeto da disciplina **Linguagem de Programação 1** **Avaliação:** AP1 N2 - Desafio Tabelas de Dispersão
 
